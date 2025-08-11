@@ -1,8 +1,8 @@
-import Tiptap from "./components/Tiptap";
+import Tiptap from "../components/Tiptap";
 
 export default function Home() {
   return (
-    <div className="flex min-h-full items-center justify-center py-8">
+    <div className="max-w-3xl mx-auto py-8">
       <Tiptap />
     </div>
   );
