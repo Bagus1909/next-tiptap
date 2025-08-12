@@ -10,7 +10,9 @@
   },
   "dependencies": {
     "@radix-ui/react-toggle": "^1.1.9",
+    "@tiptap/extension-file-handler": "^3.1.0",
     "@tiptap/extension-highlight": "^3.1.0",
+    "@tiptap/extension-image": "^3.1.0",
     "@tiptap/extension-text-align": "^3.1.0",
     "@tiptap/pm": "^3.1.0",
     "@tiptap/react": "^3.1.0",

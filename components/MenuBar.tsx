@@ -1,5 +1,6 @@
 import {
   AlignCenter,
+  AlignJustify,
   AlignLeft,
   AlignRight,
   Bold,
@@ -8,6 +9,7 @@ import {
   Heading2,
   Heading3,
   Highlighter,
+  ImageIcon,
   Italic,
   List,
   ListOrdered,
@@ -69,6 +71,11 @@ export const MenuBar = ({ editor }: { editor: Editor | null }) => {
       pressed: editor.isActive({ textAlign: "right" }),
     },
     {
+      icon: <AlignJustify className="size-4" />,
+      onClick: () => editor.chain().focus().setTextAlign("justify").run(),
+      pressed: editor.isActive({ textAlign: "right" }),
+    },
+    {
       icon: <List className="size-4" />,
       onClick: () => editor.chain().focus().toggleBulletList().run(),
       pressed: editor.isActive("bulletList"),
@@ -78,6 +85,44 @@ export const MenuBar = ({ editor }: { editor: Editor | null }) => {
       onClick: () => editor.chain().focus().toggleOrderedList().run(),
       pressed: editor.isActive("orderedList"),
     },
+    // {
+    //   icon: <ImageIcon className="size-4" />,
+    //   onClick: () => {
+    //     const url = window.prompt("Masukkan URL gambar atau upload file");
+    //     if (url) {
+    //       editor.chain().focus().setImage({ src: url }).run();
+    //     }
+    //   },
+    //   pressed: false,
+    // },
+    {
+      icon: <ImageIcon className="size-4" />,
+      onClick: () => {
+        const input = document.createElement("input");
+        input.type = "file";
+        input.accept = "image/*";
+        input.onchange = async () => {
+          const file = input.files?.[0];
+          if (!file) return;
+
+          const reader = new FileReader();
+          reader.onload = () => {
+            editor
+              .chain()
+              .focus()
+              .setImage({ src: reader.result as string })
+              .run();
+          };
+          reader.readAsDataURL(file);
+
+          // Kalau mau upload ke server, ganti bagian ini dengan fetch/axios ke API upload
+          // lalu ambil URL hasil upload -> setImage({ src: url })
+        };
+        input.click();
+      },
+      pressed: false,
+    },
+
     {
       icon: <Quote className="size-4" />,
       onClick: () => editor.chain().focus().toggleBlockquote().run(),

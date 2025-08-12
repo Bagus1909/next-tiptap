@@ -956,6 +956,11 @@
   resolved "https://registry.npmjs.org/@tiptap/extension-dropcursor/-/extension-dropcursor-3.1.0.tgz"
   integrity sha512-zXyjLLcEYFl0pYQtSe12EKjByxS0qnycZhccpgQ7ePCusoDZTTyw4yE5pMxah5gkWK8N+qqynP+2oFcwcIWSLg==
 
+"@tiptap/extension-file-handler@^3.1.0":
+  version "3.1.0"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-file-handler/-/extension-file-handler-3.1.0.tgz#65682394ccb505ab92e443b785879a049103739e"
+  integrity sha512-nCDFJjsmZ6KNLnYsgQYrzV8phacDinWJ3lnA1Qg0Axd6nlVwt6DPUlakUPjqUsOss02qwAxyneQknw6s9K7wow==
+
 "@tiptap/extension-floating-menu@^3.1.0":
   version "3.1.0"
   resolved "https://registry.npmjs.org/@tiptap/extension-floating-menu/-/extension-floating-menu-3.1.0.tgz"
@@ -985,6 +990,11 @@
   version "3.1.0"
   resolved "https://registry.npmjs.org/@tiptap/extension-horizontal-rule/-/extension-horizontal-rule-3.1.0.tgz"
   integrity sha512-EjYW72H3YAQ/yuvoMz5YtrChVesrgQ1UNB/6WynEg+frvVsfGUcNv6B9zkRT7b+XEnOVzXUW8rNlSlkrWFiSbQ==
+
+"@tiptap/extension-image@^3.1.0":
+  version "3.1.0"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-image/-/extension-image-3.1.0.tgz#114b9da1af9a0f52f45cb1ce69cf838ef93b06a6"
+  integrity sha512-qCvmXlkGEwyr/TnbPfGcSzdSXeq4p2nHnWVi/naPisM3JnSpPxSAa07+LxmJ8mThmsPwPAOB5BxRaGOV/SEvyQ==
 
 "@tiptap/extension-italic@^3.1.0":
   version "3.1.0"
